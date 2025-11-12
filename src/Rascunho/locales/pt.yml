@@ -1,0 +1,332 @@
+brands:
+  brand: Brand
+  create:
+    brandName: Name
+    buttonTitle: Criar
+    image: Imagem
+    title: Criar Nova Marca
+    url: Url
+  createButton: Create
+  name: Brand
+  shortName: Short Name
+  title: Marcas
+  validations:
+    image: Imagem é obrigatória
+    name: Nome é obrigatório
+    url: Url é obrigatória
+button:
+  about: Sobre
+  back: Voltar
+  go: IR
+  home: Início
+  notifications: Notificações
+  toggle_dark: Alternar modo escuro
+  toggle_fullscreen: Tela cheia
+  toggle_langs: Alterar idiomas
+  toggle_notifications: Notificações
+  toggle_customize: Personalizar
+categories:
+  count: Contagem
+  create:
+    buttonTitle: Criar
+    categoryName: Nome
+    parent: Pai
+    title: Criar Nova Categoria
+  createButton: Criar
+  createdSucceed: Criado com sucesso
+  stat: Estatísticas
+  title: Categorias
+  topCategories: Principais Categorias
+  validations:
+    nameRequired: Nome é obrigatório
+    parentRequired: Pai não selecionado
+category:
+  name: Categoria
+  productsCount: Quantidade de livros
+chatApp:
+  call: Chamada
+  writeMessage: Escrever mensagem
+colors:
+  color: Cor
+  create:
+    buttonTitle: Criar
+    color: Cor
+    name: Nome
+    title: Criar Nova Cor
+  createButton: Criar
+  name: Nome
+  title: Cores
+  validations:
+    colorRequired: Cor não selecionada
+    nameRequired: Nome é obrigatório
+common:
+  403Error: Você não tem permissão para acessar
+  404Error: Erro 404
+  404Message: >-
+    Desculpe, mas a página que você procura não existe, foi removida,
+    nome alterado ou está temporariamente indisponível
+  500Error: Erro 500
+  500Message: >-
+    Algo deu errado. Por favor, tente novamente mais tarde ou entre em contato com o administrador se
+    o problema persistir.
+  actions: Ações
+  cancel: Cancelar
+  confirm: Confirmar
+  create: Criar
+  currency: USD
+  date: Data
+  day: Dia
+  delete: Excluir
+  deleteConfirm: Tem certeza que deseja excluir este item?
+  deletedMessage: Excluído com sucesso
+  goHome: Voltar para o início
+  locale: pt-PT
+  maintenance: Site em manutenção
+  maintenanceDetail: >-
+    Estamos realizando manutenção programada. Voltaremos online
+    em breve!
+  month: Mês
+  name: Nome
+  new: Novo
+  notFound: Não encontrado
+  oops: Ops Página
+  price: Preço
+  search: Buscar
+  status: Status
+  week: Semana
+currencySign: R$
+customers:
+  customerName: Nome do Cliente
+  email: Email
+  joinDate: Data de Entrada
+  ordersCount: Quantidade de Pedidos
+  phone: Telefone
+  title: Clientes
+customize:
+  color: Cor
+  flatDesign: Design Plano
+  fluid: Layout Fluido
+  language: Idioma
+  layout: Layout
+  rtl: Layout RTL
+  theme: Tema
+  title: Personalizar
+dashboard:
+  activeOrders: Pedidos Ativos
+  genderChart:
+    title: Gênero dos Clientes
+  locationChart:
+    title: Localização dos Clientes
+  monthlySell: Vendas Mensais
+  products: Livross
+  recentOrders: Pedidos Recentes
+  registerSource:
+    subtitle: Total de Registros
+    title: Fonte de Registro
+  registers: Registros
+  revenueChart:
+    subtitle: Saldo Total de Receita
+    title: Gráfico de Receita
+  sells: Vendas
+  summary: Resumo
+  transactions: Transações
+  trendingProducts: Livros em Alta
+  userPlatforms:
+    subtitle: Total de Usuários
+    title: Plataformas dos Usuários
+  visits: Visitas
+  welcome:
+    congratulations1: Você alcançou
+    congratulations2: vendas.
+    greeting_message: Tenha um bom dia! Estamos felizes em vê-lo aqui.
+    title: Bem-vindo ao TekaBuko Admin
+description: O Admin TekaBuko Painel
+direction: ltr
+enums:
+  OrderStatus:
+    Delivered: Entregue
+    Processing: Processando
+    ReadyToSend: Pronto para Enviar
+    Sent: Enviado
+    Submitted: Enviado
+  ProductStatus:
+    Active: Ativo
+    Draft: Rascunho
+    NotActive: Inativo
+forgot:
+  button: Recuperar
+  email: Email
+  emailValidation: Email inválido
+  haveNotAccount: Não tem conta?
+  login: Entrar
+  register: Criar uma!
+  rememberInfo: Lembrou a senha?
+  resetPassword: Redefinir Senha
+  sendEmailSuccess: Email enviado com sucesso, verifique seu email
+  title: Esqueceu a Senha
+  username: Nome de Usuário
+home: Início
+languages:
+  ar: Árabe
+  cn: Chinês
+  de: Alemão
+  en: Inglês
+  fa: Persa
+  tr: Turco
+  pt: Português
+login:
+  createAccount: Criar uma!
+  failedMessage: Falha no login
+  forgetPassword: Esqueceu a senha
+  haveNotAccount: Não tem uma conta?
+  loginButton: Entrar
+  message: Para acessar sua conta, faça login aqui
+  password: Senha
+  rememberMe: Lembrar-me
+  skipLogin: Pular login
+  successMessage: Login realizado com sucesso 🎉
+  title: Entrar
+  username: Nome de Usuário
+  validations:
+    passwordRequired: Senha é obrigatória
+    userNameRequired: Informe o nome de usuário
+  welcome: Bem-vindo de volta!
+menu:
+  accountSettings: Configurações da Conta
+  analytics: Análises
+  announcement: Aviso
+  apps: Aplicativos
+  authentication: Autenticação
+  blog: Blog
+  brands: Marcas
+  categories: Categorias
+  chat: Chat
+  colors: Cores
+  comments: Comentários
+  createProduct: Criar livro
+  customers: Clientes
+  dashboard: Painel
+  eCommerce: eCommerce
+  error: Página de Erro
+  feedbacks: Feedbacks
+  forgetPassword: Esqueceu a Senha
+  login: Entrar
+  maintenance: Manutenção
+  messages: Mensagens
+  news: Notícias
+  notFound: 404 Não Encontrado
+  notifications: Notificações
+  orders: Pedidos
+  other: Outros
+  pages: Páginas
+  productManagement: Gestão de Livros
+  products: Livros
+  productsManagement: Gestão de Livros
+  profile: Perfil
+  register: Registrar
+  reviews: Avaliações
+  settings: Configurações
+  sms: Sms
+  support: Suporte
+  todo: Tarefas
+  users: Usuários
+  websiteSettings: Configurações do Site
+not-found: Não encontrado
+notifications:
+  clear: Limpar Tudo
+  empty: Sem notificações
+  title: Notificações
+notify:
+  welcome: >-
+    Bem-vindo ao Yummy Admin! Painel de Administração Gratuito baseado em NaiveUI e Vue3, por favor
+    Apoie este projeto dando uma estrela ⭐️ no GitHub
+orders:
+  customer: Cliente
+  itemsCount: Quantidade de Itens
+products:
+  category: Categoria
+  create:
+    barcode: Código de Barras
+    brand: Marca
+    category: Categoria
+    description: Descrição
+    discountedPrice: Preço com Desconto
+    imageName: Imagem
+    inStock: Em Estoque
+    keywords: Palavras-chave
+    media: Mídia
+    name: Nome do Livro
+    newKeyword: Nova Palavra-chave
+    price: Preço
+    pricing: Precificação
+    productInformation: Informações do Livro
+    sku: SKU
+    title: Criar Livro
+  name: Nome do Livro
+  rate: Avaliação
+  stock: Estoque
+  stoke: Estoque
+profile:
+  changePassword: Alterar Senha
+  confirmPassword: Confirmar Senha
+  email: Email
+  firstName: Nome
+  lastName: Sobrenome
+  location: Localização
+  newPassword: Nova Senha
+  notificationType: Tipo de Notificação
+  notificationTypes:
+    newMessage: Nova Mensagem
+    newOrder: Novo Pedido
+    newRegister: Novo Registro
+    outOfStock: Fora de Estoque
+  notifications: Notificações
+  oldPassword: Senha Antiga
+  personalInfo: Informações Pessoais
+  phone: Telefone
+  push: Push
+  save: Salvar
+  security: Segurança
+  sms: Sms
+  title: Perfil
+  username: Nome de Usuário
+register:
+  button: Registrar
+  haveAccount: Já tem conta?
+  login: Entrar!
+  password: Senha
+  successMessage: Registrado com sucesso 🎉
+  title: Registrar
+  username: Nome de Usuário
+reviews:
+  comment: Comentário
+  customer: Cliente
+  date: Data
+  product: Livro
+  rate: Avaliação
+support:
+  buyMeCoffee:
+    title: Compre um café para mim
+    tooltip: Apoie este projeto comprando um café
+  github:
+    title: Estrela no Github
+    tooltip: Apoie este projeto dando uma estrela ⭐️ no GitHub
+title: TekaBuko Admin
+todoApp:
+  completed: Concluído
+  createGroup:
+    groupTitle: Título do Grupo
+    taskTitle: Título da Tarefa
+    theme: Tema
+    title: Criar Grupo
+  createTask: Criar nova tarefa
+  today: Hoje
+userMenu:
+  dark: Escuro
+  language: Idioma
+  light: Claro
+  logout: Sair
+  options: Opções
+  profile: Perfil
+  signOut: Sair
+  theme: Tema

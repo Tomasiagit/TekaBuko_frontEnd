@@ -1,0 +1,342 @@
+brands:
+  brand: Marke
+  create:
+    brandName: Name
+    buttonTitle: Erstellen
+    image: Bild
+    title: Neue Marke erstellen
+    url: URL
+  createButton: Erstellen
+  name: Marke
+  shortName: Kurzname
+  title: Marken
+  validations:
+    image: Bild wird benötigt
+    name: Name wird benötigt
+    url: URL wird benötigt
+button:
+  about: Über
+  back: Zurück
+  go: LOS
+  home: Startseite
+  notifications: Benachrichtigungen
+  toggle_customize: Anpassen
+  toggle_dark: Dunkelmodus umschalten
+  toggle_fullscreen: Vollbildschirmen
+  toggle_langs: Sprache ändern
+
+categories:
+  count: Zählen
+  create:
+    buttonTitle: Erstellen
+    categoryName: Name
+    parent: Übergeordnet
+    title: Neue Kategorie erstellen
+  createButton: Erstellen
+  createdSucceed: Erfolgreich erstellt
+  stat: Statistiken
+  title: Kategorien
+  topCategories: Top -Kategorien
+  validations:
+    nameRequired: Name wird benötigt
+    parentRequired: Übergeordnete Kategorie nicht ausgewählt
+category:
+  name: Kategorie
+  productsCount: Produkte Anzahl
+chatApp:
+  call: Anruf
+  writeMessage: Schrijf bericht
+colors:
+  color: Farbe
+  create:
+    buttonTitle: Erstellen
+    color: Farbe
+    name: Name
+    title: Neue Farbe erstellen
+  createButton: Erstellen
+  name: Name
+  title: Farben
+  validations:
+    colorRequired: Farbe nicht ausgewählt
+    nameRequired: Name wird benötigt
+common:
+  403Error: Sie haben keine Zugriffsberechtigung
+  404Error: 404 Fehler
+  404Message: >-
+    Entschuldigung, aber die gesuchte Seite existiert nicht, wurde entfernt, der
+    Name wurde geändert oder ist vorübergehend nicht verfügbar
+  500Error: 500 Fehler
+  500Message: >-
+    Etwas lief schief. 
+
+    Bitte versuchen Sie es später erneut oder wenden Sie sich an den
+    Administrator, wenn das Problem bestehen bleibt.
+  actions: Aktionen
+  cancel: Stornieren
+  confirm: Bestätigen
+  create: Erstellen
+  currency: EUR
+  date: Datum
+  day: Tag
+  delete: Löschen
+  deleteConfirm: Sind Sie sicher, diesen Artikel zu löschen?
+  deletedMessage: Erfolgreich gelöscht
+  goHome: Zurück zur Startseite
+  locale: de-DE
+  maintenance: Website unter Wartung
+  maintenanceDetail: |-
+    Wir führen derzeit geplante Wartung durch. 
+    Wir werden in Kürze wieder online sein!
+  month: Monat
+  name: Name
+  new: Neu
+  notFound: Nicht gefunden
+  oops: Oops Seite
+  price: Price
+  search: Suche
+  status: Status
+  week: Woche
+currencySign: €
+customers:
+  customerName: Kundenname
+  email: E-Mail
+  joinDate: Beitrittsdatum
+  ordersCount: Bestellanzahl
+  phone: Telefon
+  title: Kunden
+customize:
+  color: Farbe
+  flatDesign: Flaches Design
+  fluid: Flüssigkeitslayout
+  language: Sprache
+  layout: Layout
+  rtl: RTL -Layout
+  theme: Design
+  title: Anpassen
+dashboard:
+  activeOrders: Aktive Bestellungen
+  genderChart:
+    title: Geschlecht des Kunden
+  locationChart:
+    title: Standort des Kunden
+  monthlySell: Monatlich verkaufen
+  products: Produkte
+  recentOrders: Aktuelle Bestellungen
+  registerSource:
+    subtitle: Gesamtregister
+    title: Quelle registrieren
+  registers: Registrierungen
+  revenueChart:
+    subtitle: Gesamtumsatzbilanz
+    title: Einnahmediagramm
+  sells: Verkäufe
+  summary: Zusammenfassung
+  transactions: Transaktionen
+  trendingProducts: Trendige Produkte
+  userPlatforms:
+    subtitle: Gesamt Benutzer
+    title: Benutzerplattformen
+  visits: Besuche
+  welcome:
+    congratulations1: Sie haben
+    congratulations2: Verkäufe erreicht.
+    greeting_message: |-
+      Einen schönen Tag noch!
+      Wir freuen uns, Sie hier zu sehen.
+    title: Willkommen bei Yummy Administrator
+description: Kostenloses Vue 3 Dashboard
+direction: ltr
+enums:
+  OrderStatus:
+    Delivered: Geliefert
+    Processing: Verarbeitung
+    ReadyToSend: Versandbereit
+    Sent: Gesendet
+    Submitted: Eingereicht
+  ProductStatus:
+    Active: Aktiv
+    Draft: Entwurf
+    NotActive: Nicht aktiv
+fa: ''
+forgot:
+  button: Wiederherstellen
+  email: E-Mail
+  emailValidation: Ungültige E-Mail
+  haveNotAccount: Kein Konto?
+  login: Anmelden
+  register: Erstellen Sie eins!
+  rememberInfo: Passwort merken?
+  resetPassword: Passwort zurücksetzen
+  sendEmailSuccess: E-Mail erfolgreich gesendet, bitte überprüfen Sie Ihre E-Mail
+  title: Passwort vergessen
+  username: Benutzername
+home: Startseite
+languages:
+  ar: Arabisch
+  cn: Chinesisch
+  de: Deutsch
+  en: Englisch
+  fa: Persisch
+  tr: Türkisch
+login:
+  createAccount: Erstellen Sie eins!
+  failedMessage: Anmeldung fehlgeschlagen
+  forgetPassword: Passwort vergessen
+  haveNotAccount: Noch kein Konto?
+  loginButton: Anmelden
+  message: Um auf Ihr Konto zuzugreifen, melden Sie sich bitte hier an
+  password: Passwort
+  rememberMe: Angemeldet bleiben
+  skipLogin: Anmeldung überspringen
+  successMessage: Erfolgreich angemeldet 🎉
+  title: Anmelden
+  username: Benutzername
+  validations:
+    passwordRequired: Passwort wird benötigt
+    userNameRequired: Benutzername eingeben
+  welcome:
+    congratulations1: ''
+    congratulations2: ''
+    title: ''
+menu:
+  accountSettings: Kontoeinstellungen
+  analytics: Analytik
+  announcement: Ankündigung
+  apps: Apps
+  authentication: Authentifizierung
+  blog: Blog
+  brands: Marken
+  categories: Kategorien
+  chat: Ketsen
+  colors: Farben
+  comments: Kommentare
+  createProduct: Produkt erstellen
+  customers: Kunden
+  dashboard: Dashboard
+  eCommerce: E-Commerce
+  error: 500 Fehler
+  feedbacks: Rückmeldungen
+  forgetPassword: Passwort vergessen
+  login: Anmelden
+  maintenance: Wartung
+  messages: Nachrichten
+  news: Neuigkeiten
+  notFound: '404'
+  notifications: Benachrichtigungen
+  orders: Bestellungen
+  other: Andere
+  pages: Seiten
+  productManagement: Produktverwaltung
+  products: Produkte
+  productsManagement: Produktmanagement
+  profile: Profil
+  register: Registrieren
+  reviews: Bewertungen
+  settings: Einstellungen
+  sms: SMS
+  support: Support
+  todo: Alles
+  users: Benutzer
+  websiteSettings: Websiteeinstellungen
+not-found: Nicht gefunden
+notifications:
+  clear: Alle klar
+  empty: Keine Benachrichtigungen
+  title: Benachrichtigungen
+notify:
+  welcome: >-
+    Willkommen bei Yummy Admin! Kostenloses Admin-Panel basierend auf Naive UI
+    und Vue. Bitte unterstützen Sie dieses Projekt, indem Sie auf GitHub einen
+    Stern ⭐️ vergeben.
+orders:
+  customer: Kundenname
+  itemsCount: Anzahl der Elemente
+products:
+  category: Kategorie
+  create:
+    barcode: Barcode
+    brand: Marke
+    category: Kategorie
+    description: Beschreibung
+    discountedPrice: Reduzierter Preis
+    imageName: Bild
+    inStock: Auf Lager
+    keywords: Schlüsselwörter
+    media: Medien
+    name: Produktname
+    newKeyword: Neues Schlüsselwort
+    price: Preis
+    pricing: Preisgestaltung
+    productInformation: Produktinformationen
+    sku: Artikelnummer
+    title: Produkt erstellen
+  name: Produktname
+  rate: Bewertung
+  stock: Aktie
+  stoke: Auf Lager
+profile:
+  changePassword: Kennwort ändern
+  confirmPassword: Passwort bestätigen
+  email: E-Mail
+  firstName: Vorname
+  lastName: Nachname
+  location: Standort
+  newPassword: Neues Passwort
+  notificationType: Benachrichtigungstyp
+  notificationTypes:
+    newMessage: Neue Nachricht
+    newOrder: Neue Bestellung
+    newRegister: Neue Registrierung
+    outOfStock: Nicht vorrätig
+  notifications: Benachrichtigungen
+  oldPassword: Altes Passwort
+  personalInfo: Persönliche Informationen
+  phone: Telefon
+  push: Drücken
+  save: Speichern
+  security: Sicherheit
+  sms: SMS
+  title: Profil
+  username: Benutzername
+register:
+  button: Registrieren
+  haveAccount: Haben Sie ein Konto?
+  login: Anmelden!
+  password: Passwort
+  successMessage: Erfolgreich registriert 🎉
+  title: Registrieren
+  username: Benutzername
+reviews:
+  comment: Kommentar
+  customer: Kunde
+  date: Datum
+  product: Produkt
+  rate: Bewertung
+support:
+  buyMeCoffee:
+    title: Kauf mir einen Kaffee
+    tooltip: Unterstützen Sie dieses Projekt, indem Sie mir einen Kaffee kaufen
+  github:
+    title: Github Star
+    tooltip: >-
+      Unterstützen Sie dieses Projekt.
+      geben
+title: TekaBuko Admin
+todoApp:
+  completed: Vollendet
+  createGroup:
+    groupTitle: GroupTitle
+    taskTitle: Aufgabenname
+    theme: Design
+    title: Groep aanmaken
+  createTask: Nieuwe taak maken
+  today: Vandaag
+userMenu:
+  dark: Dunkel
+  language: Sprache
+  light: Hell
+  logout: Abmelden
+  options: Optionen
+  profile: Profil
+  signOut: Abmelden
+  theme: Design
